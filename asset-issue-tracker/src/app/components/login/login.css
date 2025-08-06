@@ -1,0 +1,41 @@
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: calc(100vh - 200px); /* Adjust height to account for nav bar */
+}
+
+.login-container {
+  width: 100%;
+  max-width: 400px;
+  padding: 2rem;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+button {
+  margin-top: 1rem;
+}
+
+.error-message {
+  background-color: #ffebe6;
+  color: #bf2600;
+  border-radius: 3px;
+  padding: 1rem;
+  margin-top: 1.5rem;
+  text-align: center;
+}

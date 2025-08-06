@@ -1,0 +1,25 @@
+nav {
+  background-color: #fff;
+  padding: 1rem 2rem;
+  box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+a {
+  color: #42526e;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+a:hover {
+  color: #0052cc;
+  text-decoration: none;
+}
